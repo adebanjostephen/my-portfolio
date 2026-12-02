@@ -35,17 +35,17 @@ const Experience = () => {
               delay: 0.2,
               ease: "easeOut",
             }}
-            className="md:flex md:items-center md:justify-between grid mt-8"
+            className="flex items-center justify-between gap-2 mt-4 px-2 py-3 md:mt-8 md:px-0 md:py-0"
           >
-            <span className="md:text-sm text-[13px] text-gray-500 px-2 mb-2">
+            <span className="text-[13px] leading-5 whitespace-nowrap text-gray-500 md:px-2 md:mb-2 md:text-sm">
               2024-Present
             </span>
 
-            <div className="flex-center">
+            <div className="flex items-center justify-end">
               <h1 className="text-gray-500 max-sm:hidden">
                 Founder and Developer at
               </h1>
-              <Button className="bg-[#EEF4FF] text-[#3B82F6] ml-2">
+              <Button className="h-8 ml-2 px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:text-sm">
                 <Star />
                 MideCode
               </Button>
@@ -62,17 +62,17 @@ const Experience = () => {
               delay: 0.6,
               ease: "easeOut",
             }}
-            className="md:flex md:items-center md:justify-between grid mt-8"
+            className="flex items-center justify-between gap-2 mt-4 px-2 py-3 md:mt-8 md:px-0 md:py-0"
           >
-            <span className="md:text-sm text-[13px] text-gray-500 px-2 mb-2">
+            <span className="text-[13px] leading-5 whitespace-nowrap text-gray-500 md:px-2 md:mb-2 md:text-sm">
               2025-Present
             </span>
 
-            <div className="flex-center">
+            <div className="flex items-center justify-end">
               <h1 className="text-gray-500 max-sm:hidden">
                 Externship AI & Machine Learning at
               </h1>
-              <Button className="bg-[#EEF4FF] text-[#3B82F6] ml-2">
+              <Button className="h-8 ml-2 px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:text-sm">
                 <Star />
                 <span className="text-black">
                   Ex<span className="text-green-800">tern</span>
@@ -91,17 +91,17 @@ const Experience = () => {
               delay: 0.6,
               ease: "easeOut",
             }}
-            className="md:flex md:items-center md:justify-between grid mt-8"
+            className="flex items-center justify-between gap-2 mt-4 px-2 py-3 md:mt-8 md:px-0 md:py-0"
           >
-            <span className="md:text-sm text-[13px] text-gray-500 px-2 mb-2">
+            <span className="text-[13px] leading-5 whitespace-nowrap text-gray-500 md:px-2 md:mb-2 md:text-sm">
               2025-2026
             </span>
 
-            <div className="flex-center">
+            <div className="flex items-center justify-end">
               <h1 className="text-gray-500 max-sm:hidden">
                 Backend Engineer at
               </h1>
-              <Button className="bg-[#EEF4FF] text-[#3B82F6] ml-2">
+              <Button className="h-8 ml-2 px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:text-sm">
                 <Star />
                 <span className="text-black">
                   Zend<span className="text-[#1ABC55]">solv</span>
@@ -117,17 +117,17 @@ const Experience = () => {
             isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -30 }
           }
           transition={{ duration: 0.6, delay: 0.4, ease: "easeOut" }}
-          className="md:flex md:items-center md:justify-between grid mt-8"
+          className="flex items-center justify-between gap-2 mt-4 px-2 py-3 md:mt-8 md:px-0 md:py-0"
         >
-          <span className="md:text-sm text-[13px] text-gray-500 px-2 mb-2">
+          <span className="text-[13px] leading-5 whitespace-nowrap text-gray-500 md:px-2 md:mb-2 md:text-sm">
             2025-2026
           </span>
 
-          <div className="flex-center">
+          <div className="flex items-center justify-end">
             <h1 className="text-gray-500 max-sm:hidden">
               Frontend Developer at
             </h1>
-            <Button className="bg-[#EEF4FF] text-[#3B82F6] ml-2">
+            <Button className="h-8 ml-2 px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:text-sm">
               <Star />
               Bright{" "}
               <span className="text-yellow-600/90">
