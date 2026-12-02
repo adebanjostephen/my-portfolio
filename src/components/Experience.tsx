@@ -45,7 +45,7 @@ const Experience = () => {
               <h1 className="text-gray-500 max-sm:hidden">
                 Founder and Developer at
               </h1>
-              <Button className="h-8 ml-2 px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:text-sm">
+              <Button className="h-8 ml-2 px-2 has-[>svg]:px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:has-[>svg]:px-3 md:text-sm">
                 <Star />
                 MideCode
               </Button>
@@ -72,7 +72,7 @@ const Experience = () => {
               <h1 className="text-gray-500 max-sm:hidden">
                 Externship AI & Machine Learning at
               </h1>
-              <Button className="h-8 ml-2 px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:text-sm">
+              <Button className="h-8 ml-2 px-2 has-[>svg]:px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:has-[>svg]:px-3 md:text-sm">
                 <Star />
                 <span className="text-black">
                   Ex<span className="text-green-800">tern</span>
@@ -101,7 +101,7 @@ const Experience = () => {
               <h1 className="text-gray-500 max-sm:hidden">
                 Backend Engineer at
               </h1>
-              <Button className="h-8 ml-2 px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:text-sm">
+              <Button className="h-8 ml-2 px-2 has-[>svg]:px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:has-[>svg]:px-3 md:text-sm">
                 <Star />
                 <span className="text-black">
                   Zend<span className="text-[#1ABC55]">solv</span>
@@ -127,7 +127,7 @@ const Experience = () => {
             <h1 className="text-gray-500 max-sm:hidden">
               Frontend Developer at
             </h1>
-            <Button className="h-8 ml-2 px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:text-sm">
+            <Button className="h-8 ml-2 px-2 has-[>svg]:px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:has-[>svg]:px-3 md:text-sm">
               <Star />
               Bright{" "}
               <span className="text-yellow-600/90">
