@@ -42,6 +42,10 @@ export function ProjectPageContent({
 
   const closeLightbox = useCallback(() => setLightboxSrc(null), []);
 
+  const hasModelStack =
+    !!project.modelStack && project.modelStack.length > 0;
+  const hasFocusBlock = !!project.category || hasModelStack;
+
   const hasPipelines = Array.isArray(project.pipelines);
   const filteredPipelines = hasPipelines
     ? filterPipelines(project.pipelines!)
@@ -140,47 +144,6 @@ export function ProjectPageContent({
               {project.desc}
             </p>
 
-            {project.category && (
-              <div className="mt-6">
-                <span className="font-bold text-[16px] sm:text-[17px] md:text-[18px]">
-                  Focus
-                </span>
-                <div className="mt-3">
-                  <span className="inline-flex items-center rounded-full bg-[#0F172A] px-3 py-1.5 text-sm font-medium text-white">
-                    {project.category}
-                  </span>
-                </div>
-              </div>
-            )}
-
-            {project.modelStack && project.modelStack.length > 0 && (
-              <div className="mt-6">
-                <span className="font-bold text-[16px] sm:text-[17px] md:text-[18px]">
-                  Model / System Stack
-                </span>
-                <ul className="flex flex-wrap gap-2 mt-3">
-                  {project.modelStack.map((tech) => (
-                    <li key={tech}>
-                      <span className="py-1.5 px-2 bg-[#E1F9DC] text-[#178D00] text-sm !rounded-full">
-                        {tech}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
-
-            {project.outcome && (
-              <div className="mt-6">
-                <span className="font-bold text-[16px] sm:text-[17px] md:text-[18px]">
-                  Outcome
-                </span>
-                <p className="mt-2 text-base text-wrap prose font-light text-gray-700">
-                  {project.outcome}
-                </p>
-              </div>
-            )}
-
             <hr className="mt-8 mb-8" />
 
             <div>
@@ -198,6 +161,60 @@ export function ProjectPageContent({
               </ul>
             </div>
           </div>
+
+          {/* Focus / Stack and Outcome grids */}
+          {(hasFocusBlock || project.outcome) && (
+            <div
+              className={`mt-6 grid grid-cols-1 gap-4 sm:gap-6 ${
+                hasFocusBlock && project.outcome ? "md:grid-cols-2" : ""
+              }`}
+            >
+              {hasFocusBlock && (
+                <div className="rounded-xl border p-4 sm:p-6 md:p-4 bg-[#FAFAFA] min-w-0">
+                  {project.category && (
+                    <div>
+                      <span className="font-bold text-[16px] sm:text-[17px] md:text-[18px]">
+                        Focus
+                      </span>
+                      <div className="mt-3">
+                        <span className="inline-flex items-center rounded-full bg-[#0F172A] px-3 py-1.5 text-sm font-medium text-white">
+                          {project.category}
+                        </span>
+                      </div>
+                    </div>
+                  )}
+
+                  {hasModelStack && (
+                    <div className={project.category ? "mt-6" : ""}>
+                      <span className="font-bold text-[16px] sm:text-[17px] md:text-[18px]">
+                        Model / System Stack
+                      </span>
+                      <ul className="flex flex-wrap gap-2 mt-3">
+                        {project.modelStack!.map((tech) => (
+                          <li key={tech}>
+                            <span className="inline-block py-1.5 px-2 bg-[#E1F9DC] text-[#178D00] text-sm !rounded-full">
+                              {tech}
+                            </span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {project.outcome && (
+                <div className="rounded-xl border p-4 sm:p-6 md:p-4 bg-[#FAFAFA] min-w-0">
+                  <span className="font-bold text-[16px] sm:text-[17px] md:text-[18px]">
+                    Outcome
+                  </span>
+                  <p className="mt-2 text-base text-wrap prose font-light text-gray-700">
+                    {project.outcome}
+                  </p>
+                </div>
+              )}
+            </div>
+          )}
 
           {/* Pipelines variant: skip live/Github/video/gallery, show pipeline list */}
           {hasPipelines ? (

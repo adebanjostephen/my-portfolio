@@ -35,8 +35,6 @@ export const projects: Project[] = [
       "RAG",
       "Embeddings",
       "PGVector",
-      "Document QA",
-      "Source-grounded answers",
     ],
     outcome:
       "Grounded answers from code and docs with source attribution for faster trust and onboarding.",
@@ -66,10 +64,9 @@ export const projects: Project[] = [
     category: "RAG Pipeline",
     modelStack: [
       "Hybrid retrieval",
-      "Query rewriting",
       "Embedding evaluation",
       "Document routing",
-      "OCR + grounded QA",
+      
     ],
     outcome:
       "Improved document understanding and answer quality through hybrid retrieval, metadata routing, and benchmarking.",
@@ -137,20 +134,7 @@ export const projects: Project[] = [
       },
     ],
   },
-  {
-    name: "Jude Solar",
-    slug: "jude-solar",
-    show: "Premium solar installations for homes & businesses. Cut your electricity costs by up to 80%.",
-    desc: "Delivered premium solar solutions for homes and businesses. The company provides high‑quality solar installations that can reduce electricity costs by up to 80%, offering long‑term energy independence and sustainability.",
-    lang: ["React", "TypeScript", "Cloudinary", "Docker", "Whatsapp Web"],
-    img: "judesolar.png",
-    vid: "jude-solar.mp4",
-    img2: "judesolar-img2.jpg",
-    img3: "judesolar-img3.jpg",
-    link: "https://www.judesolar.com/",
-    git: "https://github.com/ZENDSOLV-TECHNOLOGIES-LIMITED/jude-solar",
-  },
-  {
+    {
     name: "StartupFounder",
     slug: "startup-founder",
     show: "Startup Founder used sanity for dynamic sections. Animated with Framer, aligning with my goal to empower developers.",
@@ -170,6 +154,64 @@ export const projects: Project[] = [
     img3: "startup-img2.jpg",
     link: "https://startup-founders-app.vercel.app/",
     git: "https://github.com/SteeveSticks/STARTUP-FULLSTACK-APP",
+  },
+  {
+    name: "Jude Solar",
+    slug: "jude-solar",
+    show: "Premium solar installations for homes & businesses. Cut your electricity costs by up to 80%.",
+    desc: "Delivered premium solar solutions for homes and businesses. The company provides high‑quality solar installations that can reduce electricity costs by up to 80%, offering long‑term energy independence and sustainability.",
+    lang: ["React", "TypeScript", "Cloudinary", "Docker", "Whatsapp Web"],
+    img: "judesolar.png",
+    vid: "jude-solar.mp4",
+    img2: "judesolar-img2.jpg",
+    img3: "judesolar-img3.jpg",
+    link: "https://www.judesolar.com/",
+    git: "https://github.com/ZENDSOLV-TECHNOLOGIES-LIMITED/jude-solar",
+  },
+      {
+    name: "ML Model Portfolio",
+    slug: "ml-model-portfolio",
+    show: "A collection of machine learning models built on real-world datasets, covering classification, regression, neural networks and more. Each project includes data preparation, model training, evaluation, and results.",
+    desc: "This portfolio showcases the machine learning models I have designed, trained, and evaluated across a range of problems. Each project follows an end-to-end workflow: data cleaning and exploration, feature engineering, model selection and training, hyperparameter tuning, and performance evaluation.",
+    lang: [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Tensorflow",
+      "Matplotlib",
+      "Jupyter Notebook",
+    ],
+    img: "ml-model.png",
+    pipelines: [
+      {
+        title: "House Price Prediction Algorithm",
+        url: "https://colab.research.google.com/drive/1-4gtsNdxilTI1ZCmw42Y93ElpsQuA344?usp=sharing",
+        description: `**Goal** — Turn raw property data into dependable house price estimates that buyers, sellers, and analysts can actually act on.
+
+**What it covers**
+
+- Sourcing and cleaning a large, messy real-world housing dataset
+- Exploring which factors genuinely drive property value
+- Engineering features and comparing multiple modelling approaches
+- Blending the strongest models into a single ensemble for stability and accuracy
+
+**Why it is built this way** — Housing prices are shaped by many weak, overlapping signals, so no single model captures the whole picture. Combining complementary approaches produces predictions that hold up across the market instead of only on one slice of it.`,
+      },
+      {
+        title: "Neural Networks With Multiclass Classification",
+        url: "https://colab.research.google.com/drive/1En5mwyNa1WsAkP2amy9BUzjA5cakUINW?usp=sharing",
+        description: `**Goal** — Recognise handwritten digits with a neural network built and examined from first principles, as a hands-on study of multiclass classification.
+
+**What it covers**
+
+- Framing a many-class recognition problem end to end: raw pixel data in, a ranked class prediction out
+- Implementing the core building blocks by hand — ReLU, which lets the network learn non-linear patterns, and Softmax, which turns raw scores into a probability across classes
+- Training, evaluating, and interpreting what the network actually learned
+
+**Why it is built this way** — It opens up the mechanics that frameworks usually hide, making it far easier to debug, tune, and reason about the models behind real production systems.`,
+      },
+    ],
   },
   {
     name: "Notion App Clone",

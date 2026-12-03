@@ -25,7 +25,7 @@ const Project = () => {
         </div>
 
         <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-8 px-3 sm:px-4 md:px-6">
-          {projects.slice(0, 4).map((data, index) => (
+          {projects.slice(0, 5).map((data, index) => (
             <motion.div
               key={index}
               initial={{ opacity: 0, y: 40 }}
@@ -86,7 +86,7 @@ const Project = () => {
           ))}
         </div>
 
-        <div className="flex justify-center mt-12">
+        <div className="flex flex-col items-center mt-12 gap-10 px-3 sm:px-4 md:px-6">
           <Link href="/projects">
             <motion.div
               whileHover={{ width: "100%" }}
@@ -107,6 +107,17 @@ const Project = () => {
               </Button>
             </motion.div>
           </Link>
+
+          <div className="w-full border rounded-2xl p-3 sm:p-5 bg-gray-50/85">
+            <Image
+              src="/img/deeplearning_certificate.jpg"
+              width={2160}
+              height={1628}
+              sizes="(max-width: 1200px) 100vw, 1100px"
+              alt="DeepLearning.AI Supervised Machine Learning Certificate"
+              className="w-full h-auto rounded-md shadow-md"
+            />
+          </div>          
         </div>
       </motion.div>
     </div>
