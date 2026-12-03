@@ -145,18 +145,16 @@ const Experience = () => {
           transition={{ duration: 0.6, delay: 0.8, ease: "easeOut" }}
           className="text-wrap prose border p-2 mt-14 rounded-sm shadow-sm"
         >
+          <span className="flex text-center gap-2">
+
           <Star className="text-[#3B82F6] mb-2" />
-          <span className="bg-[#EEF4FF] text-[#3B82F6]">
-            As a self-taught developer, I’ve built impactful projects
-            and AI products, solving real problems with Next.js,
-            TypeScript, and AI.
-            <br />
-            Actively seeking new opportunities to contribute and grow
-            professionally.{" "}
-            <span className="text-gray-700">
-              If you&apos;re looking for someone hungry to learn and
-              build — let&apos;s connect.
+          <span className="text-gray-700">
+              One of my Best Quote
             </span>
+          </span>
+          <span className="bg-[#EEF4FF] text-[#3B82F6]">
+             "Work as if, someone is working 24 hours a day to take it all away from you."
+            
           </span>
         </motion.div>
       </div>

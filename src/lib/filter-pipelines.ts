@@ -1,10 +1,11 @@
 import type { Pipeline } from "../../_data/data";
 
 const COLAB_PREFIX = "https://colab.research.google.com/";
+const NOTEBOOK_PREFIX = "/jupyter-notebook/";
 
 /**
- * Filters a pipelines array per AC-8:
- * - Keeps only rows whose url is a string starting with the Colab prefix.
+ * Filters a pipelines array:
+ * - Keeps rows whose url is a Colab link or a local Jupyter notebook file.
  * - Drops later duplicates by url or title (first kept wins).
  */
 export function filterPipelines(pipelines: Pipeline[]): Pipeline[] {
@@ -13,7 +14,14 @@ export function filterPipelines(pipelines: Pipeline[]): Pipeline[] {
   const result: Pipeline[] = [];
 
   for (const p of pipelines) {
-    if (typeof p.url !== "string" || !p.url.startsWith(COLAB_PREFIX)) {
+    if (typeof p.url !== "string") {
+      continue;
+    }
+
+    const isColab = p.url.startsWith(COLAB_PREFIX);
+    const isNotebook = p.url.startsWith(NOTEBOOK_PREFIX);
+
+    if (!isColab && !isNotebook) {
       continue;
     }
 

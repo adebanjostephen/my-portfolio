@@ -1,0 +1,15 @@
+{
+	"mcpServers": {
+		"scaledown-slm-agent": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"@scaledown/migration-agent"
+			],
+			"tools": [
+				"*"
+			]
+		}
+	}
+}
