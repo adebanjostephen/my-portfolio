@@ -53,8 +53,8 @@ export const projects: Project[] = [
     vid: "repomind-video.mp4",
     img2: "repomind_img1.png",
     img3: "repomind-img3.png",
-    link: "https://repomind-sandy.vercel.app/",
-    git: "https://github.com/SteeveSticks/Repomind",
+    link: "https://repomind-midecode.vercel.app/",
+    git: "https://github.com/adebanjostephen/Repomind",
   },
   {
     name: "RAG Pipelines",
