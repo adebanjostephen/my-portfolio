@@ -13,7 +13,7 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myportfoliome.vercel.app"),
+  metadataBase: new URL("https://my-portfolio-midecode.vercel.app/"),
   title: "Adebanjo Stephen | AI & ML Engineer",
   description:
     "AI and machine learning engineer building end-to-end systems across RAG pipelines, document intelligence, and product-grade web applications with Next.js, TypeScript, and modern AI tooling.",
@@ -43,14 +43,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://myportfoliome.vercel.app",
+    url: "https://my-portfolio-midecode.vercel.app/",
     siteName: "Adebanjo Stephen Portfolio",
     title: "Adebanjo Stephen | AI & ML Engineer",
     description:
       "AI and machine learning engineer building end-to-end systems across RAG pipelines, document intelligence, and product-grade web applications with Next.js, TypeScript, and modern AI tooling.",
     images: [
       {
-        url: "https://myportfoliome.vercel.app/img/profile-pic.jpg",
+        url: "https://my-portfolio-midecode.vercel.app/img/profile-pic.jpg",
         width: 1200,
         height: 630,
         alt: "Adebanjo Stephen | AI & ML Engineer",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     description:
       "AI and machine learning engineer building end-to-end systems across RAG pipelines, document intelligence, and product-grade web applications.",
     creator: "@Midecodez",
-    images: ["https://myportfoliome.vercel.app/img/profile-pic.jpg"],
+    images: ["https://my-portfolio-midecode.vercel.app/img/profile-pic.jpg"],
   },
   robots: {
     index: true,
@@ -94,8 +94,8 @@ export const metadata: Metadata = {
       "@context": "https://schema.org",
       "@type": "Person",
       name: "Adebanjo Stephen",
-      url: "https://myportfoliome.vercel.app",
-      image: "https://myportfoliome.vercel.app/img/profile-pic.jpg",
+      url: "https://my-portfolio-midecode.vercel.app/",
+      image: "https://my-portfolio-midecode.vercel.app/img/profile-pic.jpg",
       email: "mailto:contact@myportfoliome.vercel.app",
       sameAs: [
         "https://github.com/SteeveSticks",
@@ -125,8 +125,8 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Organization",
               name: "Adebanjo Stephen",
-              url: "https://myportfoliome.vercel.app",
-              logo: "https://myportfoliome.vercel.app/img/profile-pic.jpg",
+              url: "https://my-portfolio-midecode.vercel.app/",
+              logo: "https://my-portfolio-midecode.vercel.app/img/profile-pic.jpg",
               description:
                 "Software Engineer specializing in Frontend, Backend, and Full-stack development",
               sameAs: [

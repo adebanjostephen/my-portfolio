@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next';
 import { projects } from '@/_data/data';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://myportfoliome.vercel.app';
+  const baseUrl = 'https://my-portfolio-midecode.vercel.app';
 
   const projectRoutes = projects.map((project) => ({
     url: `${baseUrl}/project/${project.slug}`,

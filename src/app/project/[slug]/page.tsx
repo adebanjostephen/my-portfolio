@@ -23,7 +23,7 @@ export async function generateMetadata({
     };
   }
 
-  const baseUrl = "https://myportfoliome.vercel.app";
+  const baseUrl = "https://my-portfolio-midecode.vercel.app";
   const projectImage = `${baseUrl}/img/${project.img || "profile-pic.jpg"}`;
 
   return {

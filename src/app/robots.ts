@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/', '/_next/'],
     },
-    sitemap: 'https://myportfoliome.vercel.app/sitemap.xml',
+    sitemap: 'https://my-portfolio-midecode.vercel.app/sitemap.xml',
   };
 }
