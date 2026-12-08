@@ -176,7 +176,7 @@ Array order in `_data/data.ts` (homepage is the first four):
 | Metadata title | `RAG Pipelines \| Adebanjo Stephen` | existing `generateMetadata` using `project.name` |
 | Metadata description | `project.desc` | existing `generateMetadata` |
 | OG image | catalog image URL | existing `generateMetadata` using `project.img` |
-| Sitemap URL | `https://myportfoliome.vercel.app/project/rag-pipelines` | existing `sitemap.ts` map over `projects` |
+| Sitemap URL | `https://my-portfolio-midecode.vercel.app/project/rag-pipelines` | existing `sitemap.ts` map over `projects` |
 
 **Key invariants**:
 - Only URLs that start with `https://colab.research.google.com/` render.

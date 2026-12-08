@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     description:
       'Explore my portfolio of completed projects built with Next.js, React, TypeScript, and modern web technologies.',
     type: 'website',
-    url: 'https://myportfoliome.vercel.app/projects',
+    url: 'https://my-portfolio-midecode.vercel.app/projects',
   },
 };
 

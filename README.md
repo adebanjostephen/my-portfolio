@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Adebanjo Stephen Oluimide, AI/Machine Learning Engineer. Focused on merginig models and integrating them into scalable Applications.
 
-## Getting Started
+Certified machine learning tutor helping college students and career switchers master Python, regression, and neural networks.
 
-First, run the development server:
+# Adebanjo Stephen - Portfolio
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+![Adebanjo Stephen portfolio homepage](./public/homepage-screenshot.png)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## A little bit about me
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+I'm Stephen, an AI and machine learning engineer. I build systems that take raw data, documents, and messy user questions and turn them into answers people can rely on.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+A lot of my earlier work was in retrieval, mostly for document understanding and search: RAG pipelines, embeddings, and prompting strategies. The lesson that stuck is that a good answer depends as much on what you feed the model as on the model itself.
 
-## Learn More
+These days I focus on the modeling side: building machine learning models, tuning their parameters, and evaluating them properly, checking each one against a standard baseline before calling it done. Then I put it into a full-stack application, because a model only earns its keep once someone can actually use it.
 
-To learn more about Next.js, take a look at the following resources:
+## Tech stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **AI and machine learning:** Python, PyTorch, Hugging Face, OpenAI
+- **RAG and data:** LlamaIndex, PostgreSQL
+- **Backend:** FastAPI
+- **Frontend:** TypeScript, Next.js, React
+- **Infrastructure:** Docker
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Portfolio
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[Check out my portfolio, and support ❤️](https://my-portfolio-midecode.vercel.app/)
