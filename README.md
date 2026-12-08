@@ -1,6 +1,4 @@
-Adebanjo Stephen Oluimide, AI/Machine Learning Engineer. Focused on merginig models and integrating them into scalable Applications.
-
-Certified machine learning tutor helping college students and career switchers master Python, regression, and neural networks.
+Adebanjo Stephen Oluimide, AI/Machine Learning Engineer. Focused on merging models and integrating them into scalable Applications. Certified machine learning tutor helping college students and career switchers master Python, regression, and neural networks.
 
 # Adebanjo Stephen - Portfolio
 
@@ -24,4 +22,4 @@ These days I focus on the modeling side: building machine learning models, tunin
 
 ## Portfolio
 
-[Check out my portfolio, and support ❤️](https://my-portfolio-midecode.vercel.app/)
+[Check out my portfolio and support ❤️](https://my-portfolio-midecode.vercel.app/)
