@@ -12,18 +12,20 @@ const About = () => {
 
   return (
     <div ref={ref} className="py-28 mt-10 px-4 sm:px-6 lg:px-4">
-      <div className="max-w-2xl grid items-center justify-start text-wrap mx-auto prose">
+      <div className="max-w-2xl mx-auto grid items-center justify-start text-wrap mx-auto prose">
+        <div className="text-sm text-gray-500">About</div>
+        <div className="mt-1 text-lg font-semibold text-black/90 leading-snug">
+           About
+        </div>
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={
             isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }
           }
           transition={{ duration: 0.6, ease: "easeOut" }}
-          className=""
+          className="text-[15px] sm:text-[16px] text-gray-500 py-5"
         >
-          <div className="font-bold text-3xl text-black/90">
-            About
-          </div>
+      
           <p>
             I&apos;m Stephen, an AI and machine learning engineer. I
             build systems that take raw data, documents, and messy
@@ -99,7 +101,7 @@ const About = () => {
         <Link
           href="https://www.linkedin.com/in/stephenadebanjo/?isSelfProfile=true"
           target="_blank"
-          className="w-[28%] max-w-[280px] origin-bottom -rotate-[10deg]"
+          className="w-[40%] sm:w-[28%] max-w-[280px] origin-bottom -rotate-[10deg]"
         >
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -135,7 +137,7 @@ const About = () => {
         <Link
           href="https://www.linkedin.com/in/stephenadebanjo/?isSelfProfile=true"
           target="_blank"
-          className="w-[28%] max-w-[280px] -ml-[6%] origin-bottom rotate-[10deg]"
+          className="w-[40%] sm:w-[28%]  max-w-[280px] -ml-[6%] origin-bottom rotate-[10deg]"
         >
           <motion.div
             initial={{ opacity: 0, y: 30 }}

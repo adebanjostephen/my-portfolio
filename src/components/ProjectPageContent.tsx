@@ -127,33 +127,33 @@ export function ProjectPageContent({
         >
           {/* Heading and blurb (shared by all variants) */}
           <div>
-            <h2 className="font-semibold text-[32px] sm:text-[38px] md:text-[45px]">
+            <h2 className="font-semibold text-black/90 leading-snug text-[32px] sm:text-[38px] md:text-[45px]">
               {project.name}
             </h2>
-            <p className="flex-grow text-gray-600 text-[16px] sm:text-[18px] md:text-[19px] mt-0">
+            <p className="flex-grow text-sm text-gray-500 text-[16px] prose sm:text-[17px] mt-1">
               {project.show}
             </p>
           </div>
 
           {/* Description and Technologies box (shared by all variants) */}
           <div className="mt-8 rounded-xl border p-4 sm:p-6 md:p-4 bg-[#FAFAFA]">
-            <span className="font-bold text-[16px] sm:text-[17px] md:text-[18px]">
+            <span className="font-semibold text-black/90 leading-snug text-[17px] sm:text-[17px]">
               Description
             </span>
-            <p className="text-base text-wrap prose font-light text-gray-700 mt-2 flex-grow">
+            <p className="text-wrap text-[15px] sm:text-[16px] text-gray-500 prose font-light mt-2">
               {project.desc}
             </p>
 
             <hr className="mt-8 mb-8" />
 
             <div>
-              <span className="font-bold text-[16px] sm:text-[17px] md:text-[18px]">
+              <span className="font-semibold text-black/90 leading-snug text-[16px] sm:text-[17px]">
                 Technologies
               </span>
-              <ul className="flex flex-wrap gap-2 mt-3 ">
+              <ul className="flex flex-wrap gap-2 mt-3">
                 {project.lang.map((tech) => (
                   <li key={tech}>
-                    <span className="py-1.5 px-2 bg-[#E1F9DC] text-[#178D00] text-sm !rounded-full">
+                    <span className="py-1.5 px-2 bg-[#E1F9DC] text-[#178D00] text-sm rounded-full">
                       {tech}
                     </span>
                   </li>
@@ -173,11 +173,11 @@ export function ProjectPageContent({
                 <div className="rounded-xl border p-4 sm:p-6 md:p-4 bg-[#FAFAFA] min-w-0">
                   {project.category && (
                     <div>
-                      <span className="font-bold text-[16px] sm:text-[17px] md:text-[18px]">
+                      <span className="font-semibold text-black/90 leading-snug text-[16px] sm:text-[17px]">
                         Focus
                       </span>
                       <div className="mt-3">
-                        <span className="inline-flex items-center rounded-full bg-[#0F172A] px-3 py-1.5 text-sm font-medium text-white">
+                        <span className="inline-flex items-center rounded-full bg-[#0F172A] px-2 py-1.5 text-[12px] font-medium text-white">
                           {project.category}
                         </span>
                       </div>
@@ -186,7 +186,7 @@ export function ProjectPageContent({
 
                   {hasModelStack && (
                     <div className={project.category ? "mt-6" : ""}>
-                      <span className="font-bold text-[16px] sm:text-[17px] md:text-[18px]">
+                      <span className="font-semibold text-black/90 leading-snug text-[16px] sm:text-[17px]">
                         Model / System Stack
                       </span>
                       <ul className="flex flex-wrap gap-2 mt-3">
@@ -205,10 +205,10 @@ export function ProjectPageContent({
 
               {project.outcome && (
                 <div className="rounded-xl border p-4 sm:p-6 md:p-4 bg-[#FAFAFA] min-w-0">
-                  <span className="font-bold text-[16px] sm:text-[17px] md:text-[18px]">
+                  <span className="font-semibold text-black/90 leading-snug text-[16px] sm:text-[17px]">
                     Outcome
                   </span>
-                  <p className="mt-2 text-base text-wrap prose font-light text-gray-700">
+                  <p className="mt-2 text-[15px] sm:text-[16px] text-gray-500 text-wrap prose font-light">
                     {project.outcome}
                   </p>
                 </div>

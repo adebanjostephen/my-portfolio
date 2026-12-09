@@ -21,7 +21,7 @@ const Experience = () => {
           }
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
-          <h2 className="font-bold text-2xl text-black">
+          <h2 className="font-semibold text-black/90 leading-snug text-2xl">
             Work Experience
           </h2>
 
@@ -37,12 +37,12 @@ const Experience = () => {
             }}
             className="flex items-center justify-between gap-2 mt-4 px-2 py-3 md:mt-8 md:px-0 md:py-0"
           >
-            <span className="text-[13px] leading-5 whitespace-nowrap text-gray-500 md:px-2 md:mb-2 md:text-sm">
+            <span className="text-sm text-gray-500 leading-5 whitespace-nowra md:px-2 md:mb-2 md:text-sm">
               2024-Present
             </span>
 
             <div className="flex items-center justify-end">
-              <h1 className="text-gray-500 max-sm:hidden">
+              <h1 className="text-[16px] text-gray-500 max-sm:hidden">
                 Founder and Developer at
               </h1>
               <Button className="h-8 ml-2 px-2 has-[>svg]:px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:has-[>svg]:px-3 md:text-sm">
@@ -64,12 +64,12 @@ const Experience = () => {
             }}
             className="flex items-center justify-between gap-2 mt-4 px-2 py-3 md:mt-8 md:px-0 md:py-0"
           >
-            <span className="text-[13px] leading-5 whitespace-nowrap text-gray-500 md:px-2 md:mb-2 md:text-sm">
+            <span className="text-sm text-gray-500 leading-5 whitespace-nowrap md:px-2 md:mb-2 md:text-sm">
               2025-Present
             </span>
 
             <div className="flex items-center justify-end">
-              <h1 className="text-gray-500 max-sm:hidden">
+              <h1 className="text-[16px] text-gray-500 max-sm:hidden">
                 Externship AI & Machine Learning at
               </h1>
               <Button className="h-8 ml-2 px-2 has-[>svg]:px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:has-[>svg]:px-3 md:text-sm">
@@ -93,12 +93,12 @@ const Experience = () => {
             }}
             className="flex items-center justify-between gap-2 mt-4 px-2 py-3 md:mt-8 md:px-0 md:py-0"
           >
-            <span className="text-[13px] leading-5 whitespace-nowrap text-gray-500 md:px-2 md:mb-2 md:text-sm">
+            <span className="text-sm text-gray-500 leading-5 whitespace-nowrap md:px-2 md:mb-2 md:text-sm">
               2025-2026
             </span>
 
             <div className="flex items-center justify-end">
-              <h1 className="text-gray-500 max-sm:hidden">
+              <h1 className="text-[16px] text-gray-500 max-sm:hidden">
                 Backend Engineer at
               </h1>
               <Button className="h-8 ml-2 px-2 has-[>svg]:px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:has-[>svg]:px-3 md:text-sm">
@@ -119,12 +119,12 @@ const Experience = () => {
           transition={{ duration: 0.6, delay: 0.4, ease: "easeOut" }}
           className="flex items-center justify-between gap-2 mt-4 px-2 py-3 md:mt-8 md:px-0 md:py-0"
         >
-          <span className="text-[13px] leading-5 whitespace-nowrap text-gray-500 md:px-2 md:mb-2 md:text-sm">
+          <span className="text-sm text-gray-500 leading-5 whitespace-nowrap md:px-2 md:mb-2 md:text-sm">
             2025-2026
           </span>
 
           <div className="flex items-center justify-end">
-            <h1 className="text-gray-500 max-sm:hidden">
+            <h1 className="text-[16px] text-gray-500 max-sm:hidden">
               Frontend Developer at
             </h1>
             <Button className="h-8 ml-2 px-2 has-[>svg]:px-2 text-xs bg-[#EEF4FF] text-[#3B82F6] md:h-9 md:px-4 md:has-[>svg]:px-3 md:text-sm">
@@ -148,11 +148,11 @@ const Experience = () => {
           <span className="flex text-center gap-2">
 
           <Star className="text-[#3B82F6] mb-2" />
-          <span className="text-gray-700">
+          <span className="text-gray-500">
               One of my Best Quote
             </span>
           </span>
-          <span className="bg-[#EEF4FF] text-[#3B82F6]">
+          <span className="text-[15px] bg-[#EEF4FF] text-[#3B82F6]">
              "Work as if, someone is working 24 hours a day to take it all away from you."
             
           </span>

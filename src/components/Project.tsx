@@ -21,7 +21,7 @@ const Project = () => {
         className="mt-10 py-2 px-1 grid font-bold md:text-3xl text-3xl"
       >
         <div className="text-center prose">
-          <h1 className="text-[40px] max-md:text-[30px]">Shipped Projects.</h1>
+          <h1 className="text-[40px] max-md:text-[30px] mt-1 font-semibold text-black/90 leading-snug">Shipped Projects.</h1>
         </div>
 
         <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-8 px-3 sm:px-4 md:px-6">
@@ -54,14 +54,14 @@ const Project = () => {
                   </motion.div>
                 </div>
 
-                <h2 className="text-2xl font-bold mt-6 tracking-[0.10px]">
+                <h2 className="text-2xl mt-6 tracking-[0.10px] font-semibold text-black/90 leading-snug">
                   {data.name}
                 </h2>
 
-                <p className="text-base text-wrap prose font-light text-gray-700 line-clamp-2 mt-4 flex-grow">
+                <p className="text-[15px] text-gray-500 prose font-light line-clamp-2 mt-4">
                   {data.desc}
                 </p>
-                <Link href={`/project/${data.slug}`} className="">
+                <Link href={`/project/${data.slug}`}>
                   <motion.div
                     whileHover={{ width: "60%" }}
                     initial={{ width: "fit-content" }}
@@ -108,18 +108,44 @@ const Project = () => {
             </motion.div>
           </Link>
 
-          <div className="w-full border rounded-2xl p-3 sm:p-5 bg-gray-50/85">
+
+        </div>
+      </motion.div>
+
+      <div className="max-w-2xl mx-auto pt-28 pb-20 px-4 sm:px-6 lg:px-4">
+        <div className="text-sm text-gray-500">Certificates</div>
+        <div className="mt-1 text-lg font-semibold text-black/90 leading-snug">
+          Certificates
+        </div>
+        <div className="text-sm text-gray-500 py-5">
+          Earned two Coursera certifications in Supervised and Advanced Machine Learning,
+          building and evaluating models in Python with scikit-learn and XGBoost (linear regression, decision trees, neural networks)
+          on a heart disease and poland house pricing datasets, applying feature engineering and hyperparameter tuning, and scoring 100% on all graded assignments.
+        </div>
+
+        <div className="w-full md:w-full lg:w-[1100px] relative right-0 md:right-0 lg:right-50 grid md:grid lg:flex max-lg:items-center gap-10 rounded-2xl py-4">
+          <div className="">
             <Image
               src="/img/deeplearning_certificate.jpg"
               width={2160}
               height={1628}
               sizes="(max-width: 1200px) 100vw, 1100px"
               alt="DeepLearning.AI Supervised Machine Learning Certificate"
-              className="w-full h-auto rounded-md shadow-md"
+              className="w-full h-auto border bg-gray-50/85 p-3 sm:p-5 rounded-md shadow-md"
             />
-          </div>          
+          </div>
+          <div>
+            <Image
+              src="/img/deeplearning_certificate.jpg"
+              width={2160}
+              height={1628}
+              sizes="(max-width: 1200px) 100vw, 1100px"
+              alt="DeepLearning.AI Supervised Machine Learning Certificate"
+              className="w-full h-auto border bg-gray-50/85 p-3 sm:p-5 rounded-md shadow-md"
+            />
+          </div>
         </div>
-      </motion.div>
+      </div>
     </div>
   );
 };

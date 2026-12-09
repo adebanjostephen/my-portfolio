@@ -39,9 +39,9 @@ const Contact = () => {
         transition={{ duration: 0.6, ease: "easeOut" }}
         className="grid text-wrap"
       >
-        <h1 className="text-black font-bold text-3xl">Get in touch</h1>
+        <h1 className="font-semibold text-black/90 leading-snug text-3xl">Get in touch</h1>
 
-        <p className="prose mt-2 text-gray-600">
+        <p className="prose text-[16px] text-gray-500 max-sm:hidden mt-2 py-2">
           Whether it&apos;s a freelance gig, a collaboration, or a full-time
           opportunity, or want to say hi? I&apos;m always excited to connect
           with people who love building meaningful things. Drop a message, and

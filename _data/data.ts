@@ -211,6 +211,20 @@ export const projects: Project[] = [
 
 **Why it is built this way** — It opens up the mechanics that frameworks usually hide, making it far easier to debug, tune, and reason about the models behind real production systems.`,
       },
+      {
+        title: "Tree Esemble - Descision Trees",
+        url: "https://colab.research.google.com/drive/1UQh9lH3FT4fxyCty4QWq6yalxl0eAKYE?usp=sharing",
+        description: `**Goal** — Using the heart failure desease dataset to predict if a paitient have a cardiovscular desease or not.
+ 
+**What it covers**
+
+- Desicion tress with the best regularization and hyperparameters chosen architecturally to predict the target heart deasease
+- Random Forest for tree esemble. Applying and choosing accurate hyperparameters to make predction on the dataset
+- XGBOOST, applying extreme gradient boosted trees and perforoming evaluation with comparison with other models to veiw their quirks and perculiarities. 
+- Training, evaluating, and interpreting what the network actually learned
+
+**Why it is built this way** — It a framework that shows you the result and quirks of each model, making it far easier to debug, tune, choose the best and reason about the models behind real production systems.`,
+      },
     ],
   },
   {

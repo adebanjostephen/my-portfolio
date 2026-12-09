@@ -14,7 +14,7 @@ const CertifiedTutor = () => {
       aria-labelledby="certified-tutor-heading"
       className="pt-6 pb-2 px-1"
     >
-      <div ref={ref} className="pb-28 px-4 sm:px-6 lg:px-4">
+      <div ref={ref} className="pb-20 px-4 sm:px-6 lg:px-4">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
@@ -29,9 +29,10 @@ const CertifiedTutor = () => {
           <div className="relative group mt-6 rounded-2xl p-5 sm:p-6">
 
             <p className="mt-2 text-gray-600 text-sm">
-              I teach Machine Learning, from fundamentals to Advanced Nueral
-              Network. Aquired 3 students, I also engage schools in tutorial
-              session.
+              Mentor beginners and career changers in machine learning, 
+              from fundamentals to advanced neural networks. 
+              Taught 3 students one-on-one. 
+              Deliver Python and machine learning workshops for schools.
             </p>
             <div className="mt-6 flex items-center gap-4">
               <video

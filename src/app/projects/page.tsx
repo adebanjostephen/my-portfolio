@@ -21,7 +21,7 @@ export default function AllProjects() {
         className="mt-10 py-2 px-1 grid font-bold md:text-3xl text-3xl"
       >
         <div className="text-center prose">
-          <h1 className="text-[40px] max-md:text-[30px]">
+          <h1 className="text-[40px] font-semibold text-black/90 leading-snug sm:text-[30px]">
             All Shipped Projects.
           </h1>
         </div>
@@ -56,11 +56,11 @@ export default function AllProjects() {
                   </motion.div>
                 </div>
 
-                <h2 className="text-2xl font-bold mt-6 tracking-[0.10px]">
+                <h2 className="text-2xl font-semibold text-black/90 leading-snug mt-6 tracking-[0.10px]">
                   {data.name}
                 </h2>
 
-                <p className="text-base text-wrap prose font-light text-gray-700 line-clamp-2 mt-4 flex-grow">
+                <p className="text-[15px] text-gray-500 text-wrap prose font-light line-clamp-2 mt-4">
                   {data.desc}
                 </p>
                 <Link href={`/project/${data.slug}`} className="">

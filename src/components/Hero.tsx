@@ -45,7 +45,7 @@ const Hero = () => {
           transition={{ duration: 0.6, delay: 0.2, ease: "easeOut" }}
           className=""
         >
-          <h1 className="font-bold md:leading-14 leading-8 md:text-[50px] text-[30px]">
+          <h1 className="font-bold md:leading-14 leading-8 md:text-[50px] text-[30px] mt-1 font-semibold text-black/90 leading-snug">
             <span>Hi, I&apos;m Adebanjo Stephen.</span>
             <br />
             <motion.span

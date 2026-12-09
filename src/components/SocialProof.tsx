@@ -27,7 +27,7 @@ const SocialProof = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <div ref={ref} className="pt-28 pb-28 px-4 sm:px-6 lg:px-4">
+    <div ref={ref} className="pt-20 pb-28 px-4 sm:px-6 lg:px-4">
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
@@ -58,7 +58,7 @@ const SocialProof = () => {
           </div>
 
           <p className="mt-2 text-gray-600 text-sm">
-            Engaged In a 2 days daily tech Conent Creation for 2 months, and have been making Tech vidoes ever since, from Machine-Learning to Python ever since, on all Social Media platforms.
+            Created and published educational tech videos every 2 days for 2 months (30+ videos) and continue to produce content on machine learning and Python across social media platforms.
           </p>  
           <div className="mt-6 flex items-center gap-4">
             {socials.map(({ name, href, Icon }) => (
