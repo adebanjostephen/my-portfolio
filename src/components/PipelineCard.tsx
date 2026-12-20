@@ -56,7 +56,7 @@ export function PipelineCard({ pipeline }: { pipeline: Pipeline }) {
             {pipeline.title}
           </a>
 
-          <div>
+          <div className="space-y-1">
             <a
               href={pipeline.url}
               target="_blank"
@@ -65,6 +65,17 @@ export function PipelineCard({ pipeline }: { pipeline: Pipeline }) {
             >
               {pipeline.url}
             </a>
+            {pipeline.deploy ? (
+              <a
+                href={pipeline.deploy}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-emerald-700 hover:underline break-all"
+              >
+                <span aria-hidden="true">Live demo:</span>
+                <span className="break-all">{pipeline.deploy}</span>
+              </a>
+            ) : null}
           </div>
 
           <div className="mt-4 mb-2 space-y-2 break-words [overflow-wrap:anywhere]">

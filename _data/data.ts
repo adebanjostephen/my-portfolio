@@ -2,6 +2,7 @@ export type Pipeline = {
   title: string;
   url: string;
   description: string;
+  deploy?: string;
 };
 
 export type Project = {
@@ -66,7 +67,7 @@ export const projects: Project[] = [
       "Hybrid retrieval",
       "Embedding evaluation",
       "Document routing",
-      
+
     ],
     outcome:
       "Improved document understanding and answer quality through hybrid retrieval, metadata routing, and benchmarking.",
@@ -134,7 +135,7 @@ export const projects: Project[] = [
       },
     ],
   },
-    {
+  {
     name: "StartupFounder",
     slug: "startup-founder",
     show: "Startup Founder used sanity for dynamic sections. Animated with Framer, aligning with my goal to empower developers.",
@@ -168,7 +169,7 @@ export const projects: Project[] = [
     link: "https://www.judesolar.com/",
     git: "https://github.com/ZENDSOLV-TECHNOLOGIES-LIMITED/jude-solar",
   },
-      {
+  {
     name: "ML Model Portfolio",
     slug: "ml-model-portfolio",
     show: "A collection of machine learning models built on real-world datasets, covering classification, regression, neural networks and more. Each project includes data preparation, model training, evaluation, and results.",
@@ -187,43 +188,66 @@ export const projects: Project[] = [
       {
         title: "House Price Prediction Algorithm",
         url: "https://colab.research.google.com/drive/1-4gtsNdxilTI1ZCmw42Y93ElpsQuA344?usp=sharing",
-        description: `**Goal** — Turn raw property data into dependable house price estimates that buyers, sellers, and analysts can actually act on.
+        description: `**Goal:** Turn raw property data into dependable house price estimates that buyers, sellers, and analysts can actually act on.
 
 **What it covers**
 
-- Sourcing and cleaning a large, messy real-world housing dataset
-- Exploring which factors genuinely drive property value
-- Engineering features and comparing multiple modelling approaches
-- Blending the strongest models into a single ensemble for stability and accuracy
+- Sourcing and cleaning a large, messy real-world housing dataset.
+- Exploring which factors genuinely drive property value.
+- Engineering features and comparing multiple modelling approaches.
+- Blending the strongest models into a single ensemble for stability and accuracy.
 
-**Why it is built this way** — Housing prices are shaped by many weak, overlapping signals, so no single model captures the whole picture. Combining complementary approaches produces predictions that hold up across the market instead of only on one slice of it.`,
+**Why it is built this way:** Housing prices are shaped by many weak, overlapping signals, so no single model captures the whole picture. Combining complementary approaches produces predictions that hold up across the market instead of only on one slice of it.`,
       },
       {
-        title: "Neural Networks With Multiclass Classification",
-        url: "https://colab.research.google.com/drive/1En5mwyNa1WsAkP2amy9BUzjA5cakUINW?usp=sharing",
-        description: `**Goal** — Recognise handwritten digits with a neural network built and examined from first principles, as a hands-on study of multiclass classification.
+        title: "Sentiment Analysis with DistilBERT",
+        url: "https://colab.research.google.com/drive/17BcPe6dgp_weIK5I5KTFkocki0ehaMJp?usp=sharing",
+        deploy: "https://e0c1af167edcb02298.gradio.live",
+        description: ` **Goal:** Fine-tune DistilBERT to classify IMDb movie reviews as positive or negative, and measure how much it improves on a classical baseline.
+
+**Result:** 90.72% accuracy on 20,000 held-out reviews, up from 88.76% for a TF-IDF + logistic regression baseline.
 
 **What it covers**
 
-- Framing a many-class recognition problem end to end: raw pixel data in, a ranked class prediction out
-- Implementing the core building blocks by hand — ReLU, which lets the network learn non-linear patterns, and Softmax, which turns raw scores into a probability across classes
-- Training, evaluating, and interpreting what the network actually learned
+- **Data:** Cleaned 50,000 IMDb reviews (removed HTML tags and duplicates) and split them into train, validation and test sets.
+- **Modeling:** Fine-tuned distilbert-base-uncased with Hugging Face Transformers for 2 epochs (learning rate 2e-5, train batch size 32, eval batch size 64, T4 GPU, ~6 min).
+- **Evaluation:** Accuracy and a confusion matrix, plus an error analysis of where the model fails (e.g. sarcasm and mixed reviews).
+- **Experiment tracking:** Logged runs and hyperparameters with Weights & Biases and saved checkpoints to Google Drive.
 
-**Why it is built this way** — It opens up the mechanics that frameworks usually hide, making it far easier to debug, tune, and reason about the models behind real production systems.`,
+**Why it is built this way:** I used a pretrained DistilBERT because it keeps most of BERT's accuracy at a fraction of the size, so it can be fine-tuned quickly on free Colab hardware. Fine-tuning reuses its existing language understanding rather than learning from scratch.
+
+**Limitations & next steps:** Binary polarity only, trained on movie reviews. Next I'd test it on other domains and add a neutral class.
+`,
       },
       {
         title: "Tree Esemble - Descision Trees",
         url: "https://colab.research.google.com/drive/1UQh9lH3FT4fxyCty4QWq6yalxl0eAKYE?usp=sharing",
-        description: `**Goal** — Using the heart failure desease dataset to predict if a paitient have a cardiovscular desease or not.
+        description: `**Goal:** Predict whether a patient has cardiovascular disease from clinical measurements, using the Heart Failure Prediction dataset.
  
 **What it covers**
 
-- Desicion tress with the best regularization and hyperparameters chosen architecturally to predict the target heart deasease
-- Random Forest for tree esemble. Applying and choosing accurate hyperparameters to make predction on the dataset
-- XGBOOST, applying extreme gradient boosted trees and perforoming evaluation with comparison with other models to veiw their quirks and perculiarities. 
-- Training, evaluating, and interpreting what the network actually learned
+- Decision tree tuned with regularization (max depth 4, min sample split 50) to control overfitting.
+- Random Forest, with hyperparameters chosen through validation.
+- XGBoost (gradient-boosted trees), compared against the other two models on (metric, ~86.96% and ~88.04% accuracy respectively).
+- Feature importance analysis to see which clinical factors drive predictions.
 
-**Why it is built this way** — It a framework that shows you the result and quirks of each model, making it far easier to debug, tune, choose the best and reason about the models behind real production systems.`,
+**Result:** Random Forest performed best with ~88.04%, compared with ~86.96% for the single decision tree.
+
+**Why it is built this way:** A single tree is easy to interpret but overfits. Ensembles trade some interpretability for stability and accuracy. Comparing all three on the same data shows that trade-off directly. For a medical problem, I also looked at (train recall ~95.31% and test recall ~84.47%), since missing a sick patient costs more than a false alarm.   
+`
+      },
+      {
+        title: "Neural Networks With Multiclass Classification",
+        url: "https://colab.research.google.com/drive/1En5mwyNa1WsAkP2amy9BUzjA5cakUINW?usp=sharing",
+        description: `**Goal:** Recognise handwritten digits with Neural Network and examined from first principles, as a hands-on study of multiclass classification.
+
+**What it covers**
+
+- Framing a many-class recognition problem end to end: raw pixel data in, a ranked class prediction out.
+- Implementing the core building blocks by hand — ReLU, which lets the network learn non-linear patterns, and Softmax, which turns raw scores into a probability across classes.
+- Training, evaluating, and interpreting what the network actually learned, comparing the neural network's prediction to the actual outcome and displaying the results on the images.
+
+**Why it is built this way:** It opens up the mechanics that frameworks usually hide, making it far easier to debug, tune, and reason about the models behind real production systems.`,
       },
     ],
   },
