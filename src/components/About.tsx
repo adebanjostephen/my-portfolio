@@ -12,7 +12,7 @@ const About = () => {
 
   return (
     <div ref={ref} className="py-28 mt-10 px-4 sm:px-6 lg:px-4">
-      <div className="max-w-2xl mx-auto grid items-center justify-start text-wrap mx-auto prose">
+      <div className="max-w-2xl mx-auto grid items-center justify-start text-wrap prose">
         <div className="text-sm text-gray-500">About</div>
         <div className="mt-1 text-lg font-semibold text-black/90 leading-snug">
            About
