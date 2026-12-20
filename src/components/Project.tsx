@@ -58,7 +58,7 @@ const Project = () => {
                   {data.name}
                 </h2>
 
-                <p className="text-[15px] text-gray-500 prose font-light line-clamp-2 mt-4">
+                <p className="text-[16px] text-gray-500 prose font-light line-clamp-2 mt-4">
                   {data.desc}
                 </p>
                 <Link href={`/project/${data.slug}`}>
